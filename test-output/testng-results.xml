@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Admin clicked successfullty]]>
+    </line>
+    <line>
+      <![CDATA[UserManagement page visible successfullty....>true]]>
+    </line>
+    <line>
+      <![CDATA[Add user managed clicked]]>
+    </line>
+    <line>
+      <![CDATA[Click on Add Button]]>
+    </line>
+    <line>
+      <![CDATA[Select the value in the dropdown filed]]>
+    </line>
+    <line>
+      <![CDATA[Search the employee name]]>
+    </line>
+    <line>
+      <![CDATA[add the status the dropdown]]>
+    </line>
+    <line>
+      <![CDATA[Confirm pwsd ]]>
+    </line>
+    <line>
+      <![CDATA[ save buttton]]>
+    </line>
+    <line>
+      <![CDATA[User search successfully.]]>
+    </line>
+    <line>
+      <![CDATA[User search successfully.]]>
+    </line>
+    <line>
+      <![CDATA[ save buttton]]>
+    </line>
+    <line>
+      <![CDATA[User search successfully.]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-01-29T19:05:53 IST" name="Default suite" finished-at="2025-01-29T19:08:44 IST" duration-ms="171646">
+    <groups>
+    </groups>
+    <test started-at="2025-01-29T19:05:53 IST" name="Default test" finished-at="2025-01-29T19:08:44 IST" duration-ms="171646">
+      <class name="testNG.AdminFun3">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:testNG.AdminFun3@1c1bbc4e]" started-at="2025-01-29T19:05:53 IST" name="openBrowser" finished-at="2025-01-29T19:06:25 IST" duration-ms="32480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="verifyAdminPageVisibility()[pri:1, instance:testNG.AdminFun3@1c1bbc4e]" started-at="2025-01-29T19:06:25 IST" name="verifyAdminPageVisibility" finished-at="2025-01-29T19:06:31 IST" duration-ms="6030" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Admin clicked successfullty]]>
+            </line>
+            <line>
+              <![CDATA[UserManagement page visible successfullty....>true]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyAdminPageVisibility -->
+        <test-method signature="verifyUserManagement()[pri:2, instance:testNG.AdminFun3@1c1bbc4e]" started-at="2025-01-29T19:06:31 IST" name="verifyUserManagement" finished-at="2025-01-29T19:07:27 IST" depends-on-methods="testNG.AdminFun3.verifyAdminPageVisibility" duration-ms="55452" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Add user managed clicked]]>
+            </line>
+            <line>
+              <![CDATA[Click on Add Button]]>
+            </line>
+            <line>
+              <![CDATA[Select the value in the dropdown filed]]>
+            </line>
+            <line>
+              <![CDATA[Search the employee name]]>
+            </line>
+            <line>
+              <![CDATA[add the status the dropdown]]>
+            </line>
+            <line>
+              <![CDATA[Confirm pwsd ]]>
+            </line>
+            <line>
+              <![CDATA[ save buttton]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyUserManagement -->
+        <test-method signature="verifySearchUserFun()[pri:3, instance:testNG.AdminFun3@1c1bbc4e]" started-at="2025-01-29T19:07:27 IST" name="verifySearchUserFun" finished-at="2025-01-29T19:07:40 IST" depends-on-methods="testNG.AdminFun3.verifyUserManagement" duration-ms="13203" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[User search successfully.]]>
+            </line>
+            <line>
+              <![CDATA[User search successfully.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifySearchUserFun -->
+        <test-method signature="verifyUpdateUserFun()[pri:4, instance:testNG.AdminFun3@1c1bbc4e]" started-at="2025-01-29T19:07:40 IST" name="verifyUpdateUserFun" finished-at="2025-01-29T19:08:16 IST" depends-on-methods="testNG.AdminFun3.verifySearchUserFun" duration-ms="35878" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[ save buttton]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyUpdateUserFun -->
+        <test-method signature="verifyDeleteUserFun()[pri:5, instance:testNG.AdminFun3@1c1bbc4e]" started-at="2025-01-29T19:08:16 IST" name="verifyDeleteUserFun" finished-at="2025-01-29T19:08:39 IST" depends-on-methods="testNG.AdminFun3.verifyUpdateUserFun" duration-ms="23358" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[User search successfully.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyDeleteUserFun -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testNG.AdminFun3@1c1bbc4e]" started-at="2025-01-29T19:08:39 IST" name="closeBrowser" finished-at="2025-01-29T19:08:44 IST" duration-ms="5207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testNG.AdminFun3 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-09-27T18:51:25 IST" name="Default suite" finished-at="2024-09-27T18:51:33 IST" duration-ms="8683">
+    <groups>
+    </groups>
+    <test started-at="2024-09-27T18:51:25 IST" name="Default test" finished-at="2024-09-27T18:51:33 IST" duration-ms="8683">
+      <class name="tests.HRMAdminTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:tests.HRMAdminTest@3d8bbcdc]" started-at="2024-09-27T18:51:02 IST" name="openBrowser" finished-at="2024-09-27T18:51:25 IST" duration-ms="22409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="beforeTestCases(java.lang.reflect.Method)[pri:0, instance:tests.HRMAdminTest@3d8bbcdc]" started-at="2024-09-27T18:51:25 IST" name="beforeTestCases" finished-at="2024-09-27T18:51:29 IST" duration-ms="4026" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.HRMAdminTest.verifyAddFun() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTestCases -->
+        <test-method signature="verifyAddFun()[pri:1, instance:tests.HRMAdminTest@3d8bbcdc]" started-at="2024-09-27T18:51:29 IST" name="verifyAddFun" finished-at="2024-09-27T18:51:33 IST" duration-ms="4212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddFun -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.HRMAdminTest@3d8bbcdc]" started-at="2024-09-27T18:51:33 IST" name="closeBrowser" finished-at="2024-09-27T18:51:34 IST" duration-ms="583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- tests.HRMAdminTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

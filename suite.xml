@@ -1,0 +1,21 @@
+<?xml version="1.0"encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM
+
+"http://testng.org/test-1.0.dtd">
+
+<suite name="FolderName">
+
+<test name="HTMLRepopetNmae">
+
+<classes>
+   <class
+         name="testNG.MAPTestNGFlow">
+   </class>
+
+
+</classes>
+
+</test>
+
+</suite>
